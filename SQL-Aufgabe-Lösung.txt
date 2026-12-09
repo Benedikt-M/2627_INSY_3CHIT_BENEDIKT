@@ -12,3 +12,8 @@ WHERE dept_id = 10
 SELECT ENAME, JOB, SAL
 FROM emps
 WHERE JOB = 'CLERK'
+
+4.
+SELECT *
+FROM emps
+WHERE dept_id != 10
