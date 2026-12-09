@@ -1,0 +1,4 @@
+SQL Commands Übung (Angabe Outlook Aufgaben.jpg)
+
+1.
+SELECT * FROM depts
