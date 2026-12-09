@@ -22,3 +22,8 @@ WHERE dept_id != 10
 SELECT *
 FROM emps
 WHERE COMM > SAL
+
+6.
+SELECT *
+FROM emps
+WHERE HIREDATE = '1981-12-03'
