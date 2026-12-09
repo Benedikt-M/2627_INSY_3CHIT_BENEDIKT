@@ -17,3 +17,8 @@ WHERE JOB = 'CLERK'
 SELECT *
 FROM emps
 WHERE dept_id != 10
+
+5.
+SELECT *
+FROM emps
+WHERE COMM > SAL
