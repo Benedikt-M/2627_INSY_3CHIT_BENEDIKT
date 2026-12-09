@@ -2,3 +2,9 @@ SQL Commands Übung (Angabe Outlook Aufgaben.jpg)
 
 1.
 SELECT * FROM depts
+
+2.
+SELECT ENAME, JOB, HIREDATE
+FROM emps
+WHERE dept_id = 10
+
