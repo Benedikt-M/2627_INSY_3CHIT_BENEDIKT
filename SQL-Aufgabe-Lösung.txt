@@ -62,3 +62,6 @@ WHERE CHAR_LENGTH(ENAME) = 6;
 
 14.
 SELECT CONCAT(ENAME, ' - ', JOB) AS 'Mitarbeiter und Beruf' FROM emps WHERE dept_id = 30;
+
+15.
+SELECT ENAME, SAL + COMM AS ohne_ifnull, SAL + IFNULL(COMM, 0) AS mit_IFNULL FROM emps
