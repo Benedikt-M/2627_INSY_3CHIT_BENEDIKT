@@ -75,3 +75,6 @@ SELECT SUM(SAL) AS gesamt FROM emps
 18.
 SELECT AVG(IFNULL(COMM, 250)) AS Durchschnittspraemie
 FROM emps;
+
+19
+SELECT COUNT(SAL)  AS 'Anzahl Gehalt', COUNT(COMM) AS 'Anzahl Provision' FROM emps WHERE dept_id = 30;
